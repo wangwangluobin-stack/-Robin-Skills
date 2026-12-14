@@ -77,7 +77,7 @@ def test_editor():
     click("为全文生成本地精简建议")
     click("采纳这一段")
     assert ui.metric[1].value == "1"
-    ui.text_input[-1].set_value("示例平台")
+    next(f for f in ui.text_input if f.label.startswith("平台")).set_value("示例平台")
     ui.number_input[0].set_value(20.0)
     click("记录本版本分数")
     assert not ui.session_state["scores"][0]["低于20%"]

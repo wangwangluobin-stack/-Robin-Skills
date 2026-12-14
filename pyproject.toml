@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "robin-skills"
-version = "0.2.0"
+version = "1.0.0"
 description = "Read-only DOCX and CSV checks for study reports"
 requires-python = ">=3.10"
 dependencies = ["defusedxml>=0.7.1"]
